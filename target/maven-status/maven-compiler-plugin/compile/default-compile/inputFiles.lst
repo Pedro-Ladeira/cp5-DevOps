@@ -1,0 +1,7 @@
+C:\Users\Pedro Ladeira\OneDrive\Documentos\fiap 2025\DevOps\cp5\spring-boot-azure-sql-crud-main\src\main\java\com\knf\dev\demo\springbootazuresqlcrud\controller\UserController.java
+C:\Users\Pedro Ladeira\OneDrive\Documentos\fiap 2025\DevOps\cp5\spring-boot-azure-sql-crud-main\src\main\java\com\knf\dev\demo\springbootazuresqlcrud\entity\User.java
+C:\Users\Pedro Ladeira\OneDrive\Documentos\fiap 2025\DevOps\cp5\spring-boot-azure-sql-crud-main\src\main\java\com\knf\dev\demo\springbootazuresqlcrud\exception\ErrorMessage.java
+C:\Users\Pedro Ladeira\OneDrive\Documentos\fiap 2025\DevOps\cp5\spring-boot-azure-sql-crud-main\src\main\java\com\knf\dev\demo\springbootazuresqlcrud\repository\UserRepository.java
+C:\Users\Pedro Ladeira\OneDrive\Documentos\fiap 2025\DevOps\cp5\spring-boot-azure-sql-crud-main\src\main\java\com\knf\dev\demo\springbootazuresqlcrud\Application.java
+C:\Users\Pedro Ladeira\OneDrive\Documentos\fiap 2025\DevOps\cp5\spring-boot-azure-sql-crud-main\src\main\java\com\knf\dev\demo\springbootazuresqlcrud\exception\UserNotFound.java
+C:\Users\Pedro Ladeira\OneDrive\Documentos\fiap 2025\DevOps\cp5\spring-boot-azure-sql-crud-main\src\main\java\com\knf\dev\demo\springbootazuresqlcrud\exception\GlobalExceptionHandler.java

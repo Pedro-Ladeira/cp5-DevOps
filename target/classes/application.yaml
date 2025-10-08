@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    username: ideatecadmin
+    password: Ideatec!@2025
+    url: jdbc:sqlserver://ideatec-sqlserver-checkpoint5.database.windows.net:1433;database=ideatec-checkpoint5-db;encrypt=true;trustServerCertificate=false;hostNameInCertificate=*.database.windows.net;loginTimeout=30;
+  jpa:
+    show-sql: 'true'
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.SQLServerDialect
+logging:
+  level:
+    org:
+      hibernate:
+        SQL: DEBUG
